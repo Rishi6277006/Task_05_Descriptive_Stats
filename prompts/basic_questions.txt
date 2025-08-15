@@ -1,0 +1,51 @@
+# Basic Statistical Questions for SU Women's Lacrosse Data
+
+## Simple Factual Questions
+1. How many games did the SU Women's Lacrosse team play in the 2024 season?
+2. What was the team's overall win-loss record?
+3. How many players are on the roster?
+4. Who scored the most goals this season?
+5. Who had the highest shooting percentage?
+
+## Basic Statistical Analysis
+6. What was the team's win percentage?
+7. How many goals did the team score in total?
+8. How many goals did the team allow in total?
+9. What was the team's average goals per game?
+10. Who played the most minutes this season?
+
+## Player Performance Questions
+11. Which player had the most assists?
+12. Who had the most ground balls?
+13. Which player caused the most turnovers?
+14. Who had the most draw controls?
+15. Which player had the highest save percentage (for goalies)?
+
+## Team Performance Questions
+16. What was the team's best win streak?
+17. What was the team's longest losing streak?
+18. How many home games did the team play?
+19. How many away games did the team play?
+20. What was the team's record in conference play?
+
+## Efficiency Questions
+21. Who had the best goals-per-game average?
+22. Which player was most efficient with their shots?
+23. Who had the highest assist-to-turnover ratio?
+24. Which player had the best shooting percentage (minimum 10 shots)?
+25. Who was most effective in draw controls (percentage)?
+
+## Context for LLM Testing
+These questions should be answerable with basic statistical data from the SU Women's Lacrosse 2024 season. The LLM should be able to:
+- Extract relevant numbers from the provided data
+- Perform basic calculations (percentages, averages, ratios)
+- Identify players with the highest/lowest values in specific categories
+- Provide accurate factual information about team performance
+
+## Expected Response Format
+For each question, the LLM should:
+1. Provide a direct answer
+2. Cite the specific data used
+3. Show any calculations performed
+4. Indicate confidence level in the answer
+5. Note any assumptions made 

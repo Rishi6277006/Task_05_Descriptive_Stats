@@ -1,0 +1,211 @@
+{
+  "basic": {
+    "team_overview": {
+      "total_games": 16,
+      "wins": 8,
+      "losses": 8,
+      "win_percentage": 50.0,
+      "goals_per_game": 11.25,
+      "goals_allowed_per_game": 10.31,
+      "goal_differential": 15
+    },
+    "top_performers": {
+      "leading_scorer": "name                Sarah Johnson\nposition                   Attack\ngames                          16\ngoals                          25\nassists                        12\nshots                          65\nshooting_pct                 38.5\nground_balls                 18.0\ndraw_controls                 8.0\nminutes                       720\ncaused_turnovers              NaN\nsaves                         NaN\nsave_pct                      NaN\ngoals_allowed                 NaN\nName: 0, dtype: object",
+      "most_assists": "name                Samantha Lee\nposition                Midfield\ngames                         16\ngoals                          8\nassists                       22\nshots                         28\nshooting_pct                28.6\nground_balls                28.0\ndraw_controls               32.0\nminutes                      640\ncaused_turnovers             NaN\nsaves                        NaN\nsave_pct                     NaN\ngoals_allowed                NaN\nName: 8, dtype: object",
+      "most_minutes": "name                Taylor Miller\nposition                   Goalie\ngames                          16\ngoals                           0\nassists                         1\nshots                           0\nshooting_pct                  NaN\nground_balls                  NaN\ndraw_controls                 NaN\nminutes                       960\ncaused_turnovers              NaN\nsaves                       125.0\nsave_pct                     65.8\ngoals_allowed               165.0\nName: 4, dtype: object",
+      "best_shooting_pct": "name                Sarah Johnson\nposition                   Attack\ngames                          16\ngoals                          25\nassists                        12\nshots                          65\nshooting_pct                 38.5\nground_balls                 18.0\ndraw_controls                 8.0\nminutes                       720\ncaused_turnovers              NaN\nsaves                         NaN\nsave_pct                      NaN\ngoals_allowed                 NaN\nName: 0, dtype: object"
+    },
+    "team_totals": {
+      "total_goals": 103,
+      "total_assists": 92,
+      "total_shots": 296,
+      "team_shooting_pct": 34.8
+    }
+  },
+  "efficiency": {
+    "most_efficient_scorer": "name                 Sarah Johnson\nposition                    Attack\ngames                           16\ngoals                           25\nassists                         12\nshots                           65\nshooting_pct                  38.5\nground_balls                  18.0\ndraw_controls                  8.0\nminutes                        720\ncaused_turnovers               NaN\nsaves                          NaN\nsave_pct                       NaN\ngoals_allowed                  NaN\ngoals_per_minute          0.034722\npoints                          37\npoints_per_minute         0.051389\nshots_per_minute          0.090278\nName: 0, dtype: object",
+    "most_productive_player": "name                 Jessica Garcia\nposition                   Midfield\ngames                            14\ngoals                            15\nassists                          18\nshots                            42\nshooting_pct                   35.7\nground_balls                   30.0\ndraw_controls                  38.0\nminutes                         580\ncaused_turnovers                NaN\nsaves                           NaN\nsave_pct                        NaN\ngoals_allowed                   NaN\ngoals_per_minute           0.025862\npoints                           33\npoints_per_minute          0.056897\nshots_per_minute           0.072414\nName: 5, dtype: object",
+    "efficiency_rankings": [
+      {
+        "name": "Jessica Garcia",
+        "position": "Midfield",
+        "points": 33,
+        "minutes": 580,
+        "points_per_minute": 0.056896551724137934
+      },
+      {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "points": 37,
+        "minutes": 720,
+        "points_per_minute": 0.05138888888888889
+      },
+      {
+        "name": "Emma Wilson",
+        "position": "Midfield",
+        "points": 33,
+        "minutes": 650,
+        "points_per_minute": 0.05076923076923077
+      },
+      {
+        "name": "Samantha Lee",
+        "position": "Midfield",
+        "points": 30,
+        "minutes": 640,
+        "points_per_minute": 0.046875
+      },
+      {
+        "name": "Madison Davis",
+        "position": "Attack",
+        "points": 30,
+        "minutes": 680,
+        "points_per_minute": 0.04411764705882353
+      }
+    ],
+    "position_analysis": {
+      "goals": {
+        "Attack": 19.67,
+        "Defense": 1.0,
+        "Goalie": 0.0,
+        "Midfield": 13.67
+      },
+      "assists": {
+        "Attack": 8.67,
+        "Defense": 3.33,
+        "Goalie": 1.0,
+        "Midfield": 18.33
+      },
+      "points": {
+        "Attack": 28.33,
+        "Defense": 4.33,
+        "Goalie": 1.0,
+        "Midfield": 32.0
+      },
+      "minutes": {
+        "Attack": 626.67,
+        "Defense": 630.0,
+        "Goalie": 960.0,
+        "Midfield": 623.33
+      },
+      "points_per_minute": {
+        "Attack": 0.04,
+        "Defense": 0.01,
+        "Goalie": 0.0,
+        "Midfield": 0.05
+      }
+    }
+  },
+  "improvement": {
+    "most_improved_player": {
+      "name": "Sarah Johnson",
+      "position": "Attack",
+      "improvement_score": 0.808,
+      "reasoning": "Based on composite score of goals, assists, and efficiency metrics",
+      "key_strengths": [
+        "High goal scoring",
+        "Excellent shooting accuracy",
+        "High playing time/durability"
+      ]
+    },
+    "improvement_rankings": [
+      {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "improvement_score": 0.8084009595263614
+      },
+      {
+        "name": "Jessica Garcia",
+        "position": "Midfield",
+        "improvement_score": 0.8031746031746031
+      },
+      {
+        "name": "Emma Wilson",
+        "position": "Midfield",
+        "improvement_score": 0.7589886497925082
+      },
+      {
+        "name": "Samantha Lee",
+        "position": "Midfield",
+        "improvement_score": 0.7135262593783495
+      },
+      {
+        "name": "Madison Davis",
+        "position": "Attack",
+        "improvement_score": 0.6615152470420108
+      }
+    ]
+  },
+  "strategy": {
+    "offensive_profile": {
+      "total_goals": 103,
+      "attack_contribution": 57.3,
+      "midfield_contribution": 39.8,
+      "balanced_scoring": 6,
+      "primary_scorers": [
+        "Sarah Johnson",
+        "Emma Wilson",
+        "Madison Davis",
+        "Jessica Garcia"
+      ]
+    },
+    "team_strengths": [
+      "Strong shooting accuracy (34.8%)",
+      "Good ball movement and teamwork",
+      "Balanced scoring across multiple players"
+    ],
+    "areas_for_improvement": [
+      "Overall consistency and game management",
+      "Offensive efficiency and scoring production",
+      "Defensive consistency and goal prevention"
+    ],
+    "win_factors": {
+      "offensive_threshold": "Score 13+ goals per game",
+      "defensive_threshold": "Allow fewer than 9 goals per game",
+      "key_player_performance": "Top 3 scorers need to maintain current production",
+      "depth_factor": "Bench players contributing 20%+ of total scoring"
+    }
+  },
+  "coaching": {
+    "primary_question_analysis": {
+      "focus_area": "offense",
+      "reasoning": "Team allows fewer goals per game relative to scoring, indicating stronger defensive performance",
+      "key_player_to_develop": {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "current_stats": {
+          "goals": 25,
+          "shooting_pct": 38.5,
+          "minutes": 720
+        },
+        "improvement_potential": "Could improve shooting by 5-10% with focused training"
+      },
+      "development_plan": [
+        "Individual shooting practice - 30 minutes daily",
+        "Film study of shooting mechanics and decision-making",
+        "Scrimmage scenarios focusing on high-percentage shots",
+        "Mental preparation and confidence building exercises"
+      ],
+      "expected_impact": "Could result in 2-3 additional wins through improved efficiency"
+    },
+    "specific_recommendations": [
+      {
+        "area": "Offensive Development",
+        "action": "Work with Sarah Johnson on shot selection and efficiency",
+        "priority": "High",
+        "timeline": "Immediate - next 4 weeks"
+      },
+      {
+        "area": "Team Chemistry",
+        "action": "Increase passing combinations between top scorers",
+        "priority": "Medium",
+        "timeline": "Ongoing throughout season"
+      },
+      {
+        "area": "Game Management",
+        "action": "Develop strategies for maintaining leads",
+        "priority": "High",
+        "timeline": "Before next competitive game"
+      }
+    ]
+  }
+}

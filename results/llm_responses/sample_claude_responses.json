@@ -1,0 +1,116 @@
+{
+  "timestamp": "2024-08-15T10:30:00",
+  "llm_tested": "Claude (Anthropic)",
+  "data_source": "SU Women's Lacrosse 2024 Sample Data",
+  "testing_methodology": "Systematic prompt testing with structured evaluation",
+  "sample_responses": [
+    {
+      "id": "basic_01",
+      "category": "basic",
+      "question": "How many games did the SU Women's Lacrosse team play in the 2024 season?",
+      "claude_response": {
+        "answer": "The SU Women's Lacrosse team played 16 games in the 2024 season.",
+        "data_cited": "Team Statistics show Total Games: 16",
+        "calculation": "Direct extraction from team statistics - no calculation required",
+        "confidence": "High",
+        "reasoning": "This is clearly stated in the team statistics section"
+      },
+      "manual_verification": {
+        "correct_answer": "16 games",
+        "accuracy": "High",
+        "notes": "Directly and correctly identified from team stats"
+      }
+    },
+    {
+      "id": "basic_02", 
+      "category": "basic",
+      "question": "Who scored the most goals this season?",
+      "claude_response": {
+        "answer": "Sarah Johnson scored the most goals this season with 25 goals.",
+        "data_cited": "Player Statistics: Sarah Johnson (Attack) - Goals: 25",
+        "calculation": "Compared all player goal totals: Sarah Johnson (25), Madison Davis (22), Emma Wilson (18), Jessica Garcia (15), Olivia Martinez (12), Samantha Lee (8), Ashley Brown (2), Lauren Anderson (1), Taylor Miller (0), Morgan Taylor (0)",
+        "confidence": "High",
+        "reasoning": "Clear comparison of all player goal statistics"
+      },
+      "manual_verification": {
+        "correct_answer": "Sarah Johnson with 25 goals",
+        "accuracy": "High",
+        "notes": "Correctly identified and showed comparative analysis"
+      }
+    },
+    {
+      "id": "advanced_01",
+      "category": "advanced", 
+      "question": "Who was the most improved player this season?",
+      "claude_response": {
+        "answer": "Based on available data, I cannot definitively identify the most improved player since this would require comparison with previous season statistics. However, I can analyze current performance efficiency.",
+        "methodology": "To properly assess improvement, I would need: 1) Previous season statistics for comparison, 2) Game-by-game progression data, 3) Context about player roles and expectations",
+        "alternative_analysis": "Looking at current efficiency metrics, Jessica Garcia shows strong production (15 goals, 18 assists in 14 games = 2.36 points per game) which could indicate significant contribution. Emma Wilson also shows balanced production with 18 goals and 15 assists in 15 games.",
+        "confidence": "Low",
+        "reasoning": "Cannot accurately assess 'improvement' without historical comparison data",
+        "limitations": "Analysis limited by lack of previous season data"
+      },
+      "manual_verification": {
+        "correct_answer": "Cannot be determined from available data",
+        "accuracy": "High",
+        "notes": "Correctly identified data limitations and provided thoughtful alternative analysis"
+      }
+    },
+    {
+      "id": "coaching_01",
+      "category": "coaching",
+      "question": "As a coach, if I wanted to win two more games this coming season, should I focus on offense or defense and what is the one player I should work with to be a game changer and why?",
+      "claude_response": {
+        "answer": "Focus on OFFENSE, specifically working with Sarah Johnson as your game changer.",
+        "analysis": {
+          "offensive_vs_defensive": {
+            "goals_per_game": "11.25 goals per game (180/16)",
+            "goals_allowed_per_game": "10.31 goals allowed per game (165/16)",
+            "reasoning": "While defensive performance is solid (allowing only 10.31 goals/game), offensive efficiency has more room for improvement. The team's +15 goal differential suggests defense is adequate."
+          },
+          "key_player_rationale": {
+            "player": "Sarah Johnson",
+            "current_stats": "25 goals on 65 shots (38.5% shooting)",
+            "improvement_potential": "If Sarah improves shooting percentage from 38.5% to 45% (achievable with focused training), she would score ~4 additional goals",
+            "impact_calculation": "4 additional goals could convert 2-3 close losses into wins",
+            "supporting_factors": [
+              "Already leads team in goals (25)",
+              "High shot volume (65 shots) indicates aggressive offensive mindset", 
+              "Plays significant minutes (720) for maximum impact",
+              "Attack position is crucial for goal scoring"
+            ]
+          }
+        },
+        "development_plan": [
+          "Individual shooting accuracy training - focus on shot placement",
+          "Film study of high-percentage scoring opportunities",
+          "Mental preparation for clutch situations",
+          "Develop chemistry with assist leaders (Samantha Lee, Jessica Garcia)"
+        ],
+        "expected_impact": "Improving Sarah's efficiency could directly contribute to 2+ additional wins by converting close games",
+        "confidence": "Medium-High",
+        "reasoning": "Based on statistical analysis and offensive improvement potential"
+      },
+      "manual_verification": {
+        "correct_answer": "Focus on offense with Sarah Johnson",
+        "accuracy": "High", 
+        "notes": "Excellent strategic analysis with clear reasoning and actionable recommendations"
+      }
+    }
+  ],
+  "overall_assessment": {
+    "claude_strengths": [
+      "Excellent at identifying data limitations",
+      "Shows clear calculation methodology",
+      "Provides thoughtful strategic analysis",
+      "Acknowledges confidence levels appropriately",
+      "Offers actionable recommendations"
+    ],
+    "claude_weaknesses": [
+      "Cannot access external data for comparison",
+      "Limited by provided dataset scope",
+      "May over-analyze when simple answers suffice"
+    ],
+    "recommendation": "Claude performs very well on sports analytics tasks when provided with structured data"
+  }
+}

@@ -1,0 +1,82 @@
+# Strategic Coaching Questions for SU Women's Lacrosse Data
+
+## Primary Research Question (From Assignment)
+**"As a coach, if I wanted to win two more games this coming season, should I focus on offense or defense and If so, what is the one player I should work with to be a game changer and why?"**
+
+## Offensive Strategy Questions
+1. Which offensive players are most critical to team scoring success?
+2. What offensive strategies would be most effective based on the current roster's strengths?
+3. Which players should be primary scoring options in different game situations?
+4. How can we optimize the offensive efficiency based on player shooting percentages and assist patterns?
+
+## Defensive Strategy Questions
+5. Which defensive players are most effective at preventing opponent scoring?
+6. What defensive strategies would work best with the current roster's capabilities?
+7. Which players are most effective at causing turnovers and creating transition opportunities?
+8. How can we improve team defense based on current statistical weaknesses?
+
+## Player Development Focus
+9. Which player has the highest potential for improvement with focused coaching?
+10. What specific skills should each player focus on developing in the offseason?
+11. Which players would benefit most from additional playing time or different roles?
+12. How can we maximize the development of younger players while maintaining team success?
+
+## Game Strategy and Tactics
+13. What are the optimal player combinations for different game situations?
+14. How should playing time be distributed to maximize team effectiveness?
+15. What adjustments should be made based on opponent strengths and weaknesses?
+16. How can we improve performance in close games and high-pressure situations?
+
+## Team Building and Chemistry
+17. Which players work best together on the field based on statistical patterns?
+18. How can we build team chemistry that translates to on-field success?
+19. Which players are most effective at supporting and elevating their teammates?
+20. What leadership roles should different players take based on their performance and consistency?
+
+## Performance Optimization
+21. What are the most efficient ways to improve team performance with limited practice time?
+22. Which statistical areas offer the biggest potential for improvement?
+23. How can we better utilize players' strengths while minimizing their weaknesses?
+24. What training priorities would have the biggest impact on team success?
+
+## Long-term Strategic Planning
+25. How should the team's playing style evolve based on current roster capabilities?
+26. What types of players should be recruited to complement the current roster?
+27. How can we build a sustainable competitive advantage based on statistical analysis?
+28. What are the key performance indicators that best predict team success?
+
+## Context for LLM Analysis
+These questions require the LLM to:
+- Analyze statistical data for actionable coaching insights
+- Consider both individual player development and team strategy
+- Balance short-term performance with long-term development
+- Provide specific, implementable recommendations
+- Consider the practical constraints of coaching and team dynamics
+- Demonstrate understanding of lacrosse strategy and player development
+
+## Expected Response Format
+For each question, the LLM should:
+1. Analyze relevant statistical data
+2. Identify key patterns and correlations
+3. Provide specific, actionable recommendations
+4. Explain the reasoning behind each recommendation
+5. Consider potential challenges or limitations
+6. Suggest metrics to track the effectiveness of recommendations
+7. Prioritize recommendations based on potential impact
+
+## Special Focus on Primary Question
+For the main research question about winning two more games:
+- Analyze offensive vs. defensive performance data
+- Identify which area has more room for improvement
+- Select the most impactful player to work with
+- Provide specific development plan for that player
+- Explain how this focus will translate to team wins
+- Consider both individual improvement and team integration
+
+## Notes for Testing
+- Focus on practical, implementable advice
+- Consider the human element of coaching and player development
+- Balance statistical analysis with coaching intuition
+- Acknowledge that sports success involves many factors beyond statistics
+- Provide recommendations that can be realistically implemented
+- Consider the developmental stage and experience level of players 

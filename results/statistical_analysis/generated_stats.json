@@ -1,0 +1,268 @@
+{
+  "team": {
+    "total_games": 16,
+    "wins": 8,
+    "losses": 8,
+    "win_percentage": 50.0
+  },
+  "players": {
+    "total_players": 10,
+    "top_scorers": [
+      {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "games": 16,
+        "goals": 25,
+        "assists": 12,
+        "shots": 65,
+        "shooting_pct": 38.5,
+        "ground_balls": 18,
+        "draw_controls": 8,
+        "minutes": 720
+      },
+      {
+        "name": "Madison Davis",
+        "position": "Attack",
+        "games": 16,
+        "goals": 22,
+        "assists": 8,
+        "shots": 58,
+        "shooting_pct": 37.9,
+        "ground_balls": 15,
+        "draw_controls": 3,
+        "minutes": 680
+      },
+      {
+        "name": "Emma Wilson",
+        "position": "Midfield",
+        "games": 15,
+        "goals": 18,
+        "assists": 15,
+        "shots": 52,
+        "shooting_pct": 34.6,
+        "ground_balls": 25,
+        "draw_controls": 45,
+        "minutes": 650
+      },
+      {
+        "name": "Jessica Garcia",
+        "position": "Midfield",
+        "games": 14,
+        "goals": 15,
+        "assists": 18,
+        "shots": 42,
+        "shooting_pct": 35.7,
+        "ground_balls": 30,
+        "draw_controls": 38,
+        "minutes": 580
+      },
+      {
+        "name": "Olivia Martinez",
+        "position": "Attack",
+        "games": 12,
+        "goals": 12,
+        "assists": 6,
+        "shots": 35,
+        "shooting_pct": 34.3,
+        "ground_balls": 12,
+        "draw_controls": 5,
+        "minutes": 480
+      }
+    ],
+    "most_efficient": [
+      {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "games": 16,
+        "goals": 25,
+        "assists": 12,
+        "shots": 65,
+        "shooting_pct": 38.5,
+        "ground_balls": 18,
+        "draw_controls": 8,
+        "minutes": 720
+      },
+      {
+        "name": "Emma Wilson",
+        "position": "Midfield",
+        "games": 15,
+        "goals": 18,
+        "assists": 15,
+        "shots": 52,
+        "shooting_pct": 34.6,
+        "ground_balls": 25,
+        "draw_controls": 45,
+        "minutes": 650
+      },
+      {
+        "name": "Madison Davis",
+        "position": "Attack",
+        "games": 16,
+        "goals": 22,
+        "assists": 8,
+        "shots": 58,
+        "shooting_pct": 37.9,
+        "ground_balls": 15,
+        "draw_controls": 3,
+        "minutes": 680
+      },
+      {
+        "name": "Ashley Brown",
+        "position": "Defense",
+        "games": 16,
+        "goals": 2,
+        "assists": 5,
+        "shots": 8,
+        "shooting_pct": 25.0,
+        "ground_balls": 42,
+        "draw_controls": 2,
+        "caused_turnovers": 28,
+        "minutes": 720
+      },
+      {
+        "name": "Taylor Miller",
+        "position": "Goalie",
+        "games": 16,
+        "goals": 0,
+        "assists": 1,
+        "shots": 0,
+        "saves": 125,
+        "save_pct": 65.8,
+        "goals_allowed": 165,
+        "minutes": 960
+      }
+    ],
+    "key_contributors": [
+      {
+        "name": "Sarah Johnson",
+        "position": "Attack",
+        "games": 16,
+        "goals": 25,
+        "assists": 12,
+        "shots": 65,
+        "shooting_pct": 38.5,
+        "ground_balls": 18,
+        "draw_controls": 8,
+        "minutes": 720
+      },
+      {
+        "name": "Emma Wilson",
+        "position": "Midfield",
+        "games": 15,
+        "goals": 18,
+        "assists": 15,
+        "shots": 52,
+        "shooting_pct": 34.6,
+        "ground_balls": 25,
+        "draw_controls": 45,
+        "minutes": 650
+      },
+      {
+        "name": "Madison Davis",
+        "position": "Attack",
+        "games": 16,
+        "goals": 22,
+        "assists": 8,
+        "shots": 58,
+        "shooting_pct": 37.9,
+        "ground_balls": 15,
+        "draw_controls": 3,
+        "minutes": 680
+      },
+      {
+        "name": "Ashley Brown",
+        "position": "Defense",
+        "games": 16,
+        "goals": 2,
+        "assists": 5,
+        "shots": 8,
+        "shooting_pct": 25.0,
+        "ground_balls": 42,
+        "draw_controls": 2,
+        "caused_turnovers": 28,
+        "minutes": 720
+      },
+      {
+        "name": "Taylor Miller",
+        "position": "Goalie",
+        "games": 16,
+        "goals": 0,
+        "assists": 1,
+        "shots": 0,
+        "saves": 125,
+        "save_pct": 65.8,
+        "goals_allowed": 165,
+        "minutes": 960
+      },
+      {
+        "name": "Jessica Garcia",
+        "position": "Midfield",
+        "games": 14,
+        "goals": 15,
+        "assists": 18,
+        "shots": 42,
+        "shooting_pct": 35.7,
+        "ground_balls": 30,
+        "draw_controls": 38,
+        "minutes": 580
+      },
+      {
+        "name": "Lauren Anderson",
+        "position": "Defense",
+        "games": 15,
+        "goals": 1,
+        "assists": 3,
+        "shots": 5,
+        "shooting_pct": 20.0,
+        "ground_balls": 35,
+        "draw_controls": 1,
+        "caused_turnovers": 22,
+        "minutes": 650
+      },
+      {
+        "name": "Olivia Martinez",
+        "position": "Attack",
+        "games": 12,
+        "goals": 12,
+        "assists": 6,
+        "shots": 35,
+        "shooting_pct": 34.3,
+        "ground_balls": 12,
+        "draw_controls": 5,
+        "minutes": 480
+      },
+      {
+        "name": "Samantha Lee",
+        "position": "Midfield",
+        "games": 16,
+        "goals": 8,
+        "assists": 22,
+        "shots": 28,
+        "shooting_pct": 28.6,
+        "ground_balls": 28,
+        "draw_controls": 32,
+        "minutes": 640
+      },
+      {
+        "name": "Morgan Taylor",
+        "position": "Defense",
+        "games": 13,
+        "goals": 0,
+        "assists": 2,
+        "shots": 3,
+        "shooting_pct": 0.0,
+        "ground_balls": 24,
+        "draw_controls": 0,
+        "caused_turnovers": 18,
+        "minutes": 520
+      }
+    ]
+  },
+  "advanced": {
+    "most_improved": "Analysis requires historical data comparison",
+    "impact_players": "Analysis requires correlation with team performance",
+    "efficiency_analysis": "Efficiency analysis based on goals per minute/opportunity",
+    "team_strengths": "Team strength analysis based on statistical patterns",
+    "areas_for_improvement": "Improvement areas based on statistical weaknesses"
+  }
+}

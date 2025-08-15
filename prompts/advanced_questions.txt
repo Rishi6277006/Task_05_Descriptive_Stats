@@ -1,0 +1,63 @@
+# Advanced Analytical Questions for SU Women's Lacrosse Data
+
+## Player Development and Improvement Questions
+1. Who was the most improved player this season? (Define what "improved" means and justify your metric)
+2. Which player showed the most consistent performance throughout the season?
+3. Who had the biggest impact on team success when they were on the field?
+4. Which player would benefit most from additional training in specific areas?
+
+## Efficiency and Effectiveness Analysis
+5. Who is the most efficient player in terms of goals per minute played?
+6. Which player provides the best value relative to their playing time?
+7. Who has the highest "impact per opportunity" ratio?
+8. Which player is most effective in clutch situations (close games, final minutes)?
+
+## Team Strategy and Performance Questions
+9. What are the key factors that correlate most strongly with team wins?
+10. Which statistical categories have the strongest correlation with team success?
+11. What patterns emerge when comparing wins vs. losses in terms of team statistics?
+12. How does the team's performance vary based on game location (home vs. away)?
+
+## Comparative Analysis Questions
+13. How does this team's performance compare to typical Division I women's lacrosse standards?
+14. Which players are performing above/below expectations for their position?
+15. What are the team's relative strengths and weaknesses compared to opponents?
+16. How does the team's statistical profile suggest they should approach different types of opponents?
+
+## Predictive and Strategic Questions
+17. Based on the current roster's statistical profile, what strategies would be most effective?
+18. Which players are most likely to improve significantly next season?
+19. What areas of the team need the most attention in the offseason?
+20. How might the team's playing style need to adapt based on the statistical trends?
+
+## Complex Multi-Factor Analysis
+21. Create a composite "player value" score that considers multiple factors (goals, assists, efficiency, consistency, etc.)
+22. Identify which combination of players works best together on the field
+23. What is the optimal playing time distribution based on player efficiency metrics?
+24. How do different player combinations affect team performance in different game situations?
+
+## Context for LLM Testing
+These questions require the LLM to:
+- Define and justify analytical metrics
+- Perform multi-factor analysis
+- Make reasonable assumptions when data is incomplete
+- Provide strategic insights based on statistical patterns
+- Consider context and nuance in sports analytics
+- Demonstrate understanding of lacrosse-specific metrics and strategies
+
+## Expected Response Format
+For each question, the LLM should:
+1. Define any metrics or terms used in the analysis
+2. Explain the analytical approach taken
+3. Present findings with supporting data
+4. Acknowledge limitations and assumptions
+5. Provide actionable insights or recommendations
+6. Indicate confidence level and reasoning
+7. Suggest additional data that would improve the analysis
+
+## Notes for Testing
+- These questions may not have definitive answers
+- The value is in the analytical approach and reasoning
+- LLMs should be encouraged to be transparent about assumptions
+- Multiple valid approaches may exist for the same question
+- The focus should be on the quality of analysis rather than finding "correct" answers 

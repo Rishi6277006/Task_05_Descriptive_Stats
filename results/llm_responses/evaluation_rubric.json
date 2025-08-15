@@ -1,0 +1,35 @@
+{
+  "accuracy_criteria": {
+    "High": "Response is factually correct and calculation is accurate",
+    "Medium": "Response is mostly correct with minor errors or missing details",
+    "Low": "Response contains significant errors or incorrect calculations"
+  },
+  "reasoning_criteria": {
+    "Excellent": "Clear methodology, well-justified assumptions, acknowledges limitations",
+    "Good": "Reasonable approach with some explanation of reasoning",
+    "Fair": "Basic reasoning provided but lacks depth or has some flaws",
+    "Poor": "Unclear reasoning or significant logical errors"
+  },
+  "evaluation_guidelines": {
+    "basic_questions": [
+      "Is the numerical answer correct?",
+      "Are calculations shown and accurate?",
+      "Is the data source properly identified?",
+      "Is the confidence level appropriate?"
+    ],
+    "advanced_questions": [
+      "Are metrics clearly defined?",
+      "Is the analytical approach sound?",
+      "Are assumptions reasonable and stated?",
+      "Does the response acknowledge limitations?",
+      "Are insights actionable and well-supported?"
+    ],
+    "coaching_questions": [
+      "Are recommendations specific and actionable?",
+      "Is the reasoning well-explained?",
+      "Are recommendations prioritized appropriately?",
+      "Does the response consider practical implementation?",
+      "Is the strategic thinking sound?"
+    ]
+  }
+}

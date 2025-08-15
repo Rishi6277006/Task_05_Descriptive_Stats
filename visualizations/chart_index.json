@@ -1,0 +1,26 @@
+{
+  "generated_at": "2024-08-15",
+  "description": "Visualizations for SU Women's Lacrosse LLM Analysis Project",
+  "charts": [
+    {
+      "name": "Player Performance Analysis",
+      "file": "player_performance_analysis.png",
+      "description": "Comparison of individual player statistics across key metrics"
+    },
+    {
+      "name": "Team Overview",
+      "file": "team_overview.png",
+      "description": "Overall team performance and season progression"
+    },
+    {
+      "name": "Strategic Analysis",
+      "file": "strategic_analysis.png",
+      "description": "Charts for coaching decision-making and strategy development"
+    },
+    {
+      "name": "LLM Comparison",
+      "file": "llm_comparison.png",
+      "description": "Comparison of different LLM performance on sports analytics tasks"
+    }
+  ]
+}
